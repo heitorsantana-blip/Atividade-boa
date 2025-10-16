@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn" onclick="verificar();"> Enter </button>
+    <p id="texto"></p>
+    
+
+    <br><br><br><br><br>
+
+
+    <form onsubmit="cadastro(); return false">
+        <input type="text" id="nome" placeholder="Digite seu Nome:"> <br> <br>
+        <input type="text" id="email" placeholder="Digite seu Email:">
+        <br>   <br>
+
+        <p id="Consulta"></p>
+
+        <button type="submit">Cadastro</button>
+        <button type="button" onclick="consulta();">Consulta</button>
+    </form>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
